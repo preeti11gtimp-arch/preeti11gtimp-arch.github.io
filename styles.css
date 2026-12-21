@@ -84,6 +84,10 @@ html.no-js .js-only {
   display: none !important;
 }
 
+html.no-js .contact-actions-secondary {
+  grid-template-columns: 1fr;
+}
+
 html.no-js .pipe-node,
 html.no-js .tool-token,
 html.no-js .skill-token {
@@ -485,6 +489,10 @@ button {
   line-height: 1.2;
   transition: background-color 160ms var(--ease-out), color 160ms var(--ease-out), border-color 160ms var(--ease-out);
   max-width: 100%;
+}
+
+.btn svg {
+  flex-shrink: 0;
 }
 
 .mono-btn {
@@ -2202,6 +2210,7 @@ html.no-js .directory-row-highlight .skill-token:hover {
   .explorer-console,
   .print-btn,
   [data-copy-email],
+  [download],
   .hero-pipeline,
   .bento-strip,
   .pipe-pulse,
